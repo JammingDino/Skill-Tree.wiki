@@ -20,7 +20,7 @@ YourDatapack.zip
 
 Every skill file represents a single node in the skill tree. The page above outlines the structure of each file. `<skill_name>.json`
 
-## 3. [[Effect Types](https://www.notion.so/Effect-Types-2a727df96615808d96e3dbcfaccbdf5b?pvs=21)](https://www.notion.so/Effect-Types-2a727df96615808d96e3dbcfaccbdf5b?pvs=21)
+## 3. [[Effect Types](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types)
 
 The effects array is the functional core of the skill. You can mix and match multiple effects in a single skill. The page above outlines the structure of each different effect you can have within your skill.
 
