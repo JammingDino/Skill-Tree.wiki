@@ -16,7 +16,7 @@ YourDatapack.zip
 - **Namespace:** You can use `jd_skill_tree` to overwrite default skills, or your own namespace (e.g., `mypack`) to add new ones.
 - **Skill ID:** The filename becomes the ID. For example, `iron_skin.json` in the namespace `mypac`k becomes `mypack:iron_skin`.
 
-## 2. [[Skill JSON Format](https://www.notion.so/Skill-JSON-Format-2a727df9661580309ce2ca7114655564?pvs=21)](https://www.notion.so/Skill-JSON-Format-2a727df9661580309ce2ca7114655564?pvs=21)
+## 2. [Skill JSON Format](https://github.com/JammingDino/Skill-Tree/wiki/Skill-JSON-Format)
 
 Every skill file represents a single node in the skill tree. The page above outlines the structure of each file. `<skill_name>.json`
 
