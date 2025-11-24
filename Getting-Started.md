@@ -81,3 +81,7 @@ If a skill fails to load, search the `latest.log` for:
 `[jd_skill_tree] Failed to parse skill:`
 
 This will usually tell you if a field name is wrong or a comma is missing.
+
+## 6. Exporting
+
+By this point you should have a datapack, which is working and functional, now you can leave it as is, just a datapack, but sometimes a *mod* is much easier to deploy at scale, and easier to share and for others to use. So I have made a tool to help with this: [Datapack-Converter](https://github.com/JammingDino/Datapack-Converter) which convert a datapack into a mod.
