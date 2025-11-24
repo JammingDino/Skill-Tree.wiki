@@ -2,9 +2,9 @@
 
 The effects array is the functional core of the skill. You can mix and match multiple effects in a single skill.
 
-| Attribute Modifiers | [`jd_skill_tree:attribute`](https://www.notion.so/Effect-Types-2a727df96615808d96e3dbcfaccbdf5b?pvs=21) |
+| Attribute Modifiers | [`jd_skill_tree:attribute`](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#attribute-modifiers-jd_skill_treeattribute) |
 | --- | --- |
-| Mining Speed | [**`jd_skill_tree:mining_speed`**](https://www.notion.so/Effect-Types-2a727df96615808d96e3dbcfaccbdf5b?pvs=21) |
+| Mining Speed | [**`jd_skill_tree:mining_speed`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#mining-speed-jd_skill_treemining_speed) |
 
 ## Attribute Modifiers (`jd_skill_tree:attribute`)
 
