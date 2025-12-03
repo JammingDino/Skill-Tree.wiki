@@ -12,7 +12,7 @@ The effects array is the functional core of the skill. You can mix and match mul
 | Experience Multiplier | [**`jd_skill_tree:experience`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#experience-multiplier-jd_skill_treeexperience) |
 | Swim Speed | [**`jd_skill_tree:swim_speed`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#swim-speed-jd_skill_treeswim_speed) |
 | Lava Speed | [**`jd_skill_tree:lava_speed`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#lava-speed-jd_skill_treelava_speed) |
-
+---
 ## Attribute Modifiers (`jd_skill_tree:attribute`)
 
 Directly modifies vanilla or modded entity attributes (Health, Damage, Speed, Luck, Reach, etc.).
@@ -32,7 +32,7 @@ Directly modifies vanilla or modded entity attributes (Health, Damage, Speed, Lu
   "value": 2.5
 }
 ```
-
+---
 ## **Mining Speed (`jd_skill_tree:mining_speed`)**
 
 A custom effect that multiplies breaking speed for **all** blocks.
@@ -48,7 +48,7 @@ A custom effect that multiplies breaking speed for **all** blocks.
   "value": 0.1
 }
 ```
-
+---
 ## Potion Effects (`jd_skill_tree:potion`)
 
 Applies a vanilla or modded status effect to the player. The effect is reapplied continuously while the skill is unlocked, effectively making it permanent.
@@ -68,7 +68,7 @@ Applies a vanilla or modded status effect to the player. The effect is reapplied
   "hide_particles": true
 }
 ```
-
+---
 ## Enchantment Bonus (`jd_skill_tree:enchantment`)
 
 Adds "virtual" enchantment levels to items held or worn in specific slots. Useful for adding stats like Sharpness or Protection permanently.
@@ -90,7 +90,7 @@ Adds "virtual" enchantment levels to items held or worn in specific slots. Usefu
   "over_enchant": false
 }
 ```
-
+---
 ## Attack Knockback (`jd_skill_tree:attack_knockback`)
 
 Modifies the knockback applied to enemies when the player attacks them.
@@ -106,7 +106,7 @@ Modifies the knockback applied to enemies when the player attacks them.
   "value": -1.5
 }
 ```
-
+---
 ## Experience Multiplier (`jd_skill_tree:experience`)
 
 Multiplies experience orbs collected by the player.
@@ -122,7 +122,7 @@ Multiplies experience orbs collected by the player.
   "value": 0.5
 }
 ```
-
+---
 ## Swim Speed (`jd_skill_tree:swim_speed`)
 
 Multiplies the player's movement speed while in water (both swimming and walking).
@@ -138,7 +138,7 @@ Multiplies the player's movement speed while in water (both swimming and walking
   "value": 0.5
 }
 ```
-
+---
 ## Lava Speed (`jd_skill_tree:lava_speed`)
 
 Multiplies the player's movement speed while inside lava. Useful for "Nether Crawler" builds.
