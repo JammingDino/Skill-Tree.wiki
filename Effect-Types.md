@@ -12,6 +12,8 @@ The effects array is the functional core of the skill. You can mix and match mul
 | Experience Multiplier | [**`jd_skill_tree:experience`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#experience-multiplier-jd_skill_treeexperience) |
 | Swim Speed | [**`jd_skill_tree:swim_speed`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#swim-speed-jd_skill_treeswim_speed) |
 | Lava Speed | [**`jd_skill_tree:lava_speed`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#lava-speed-jd_skill_treelava_speed) |
+| Effect Immunity | [**`jd_skill_tree:effect_immunity`**](https://github.com/JammingDino/Skill-Tree/wiki/Effect-Types#effect-immunity-jd_skill_treeeffect_immunity) |
+
 ---
 ## Attribute Modifiers (`jd_skill_tree:attribute`)
 
@@ -152,5 +154,21 @@ Multiplies the player's movement speed while inside lava. Useful for "Nether Cra
 {
   "type": "jd_skill_tree:lava_speed",
   "value": 2.0
+}
+```
+---
+## Effect Immunity (`jd_skill_tree:effect_immunity`)
+
+Prevents specific status effects from being applied to the player.
+
+| **Parameter** | **Type** | **Default** | **Description** |
+| --- | --- | --- | --- |
+| type | String | - | Must be `jd_skill_tree:effect_immunity`. |
+| effect | String | - | The Resource Location of the effect to block (e.g., `minecraft:poison`, `minecraft:wither`, `minecraft:hunger`). |
+
+```json
+{
+  "type": "jd_skill_tree:effect_immunity",
+  "effect": "minecraft:poison"
 }
 ```
